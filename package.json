@@ -1,5 +1,5 @@
 {
-  "name": "GataBot-MD",
+  "name": "ZENTRAXBOT-MD",
   "version": "1.7.0",
   "description": "Super Bot WhatsApp",
   "main": "index.js",
@@ -16,16 +16,16 @@
     "test": "node test.js",
     "test2": "nodemon index.js"
   },
-  "homepage": "https://github.com/GataNina-Li/GataBot-MD",
+  "homepage": "https://github.com/ANGELOFCDEV/ZENTRAXBOT-MD",
   "author": {
-    "name": "GataNina-Li"
+    "name": "ANGELOFCDEV"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GataNina-Li/GataBot-MD.git"
+    "url": "git+https://github.com/ANGELOFCDEV/ZENTRAXBOT-MD.git"
   },
   "bugs": {
-    "url": "https://github.com/GataNina-Li/GataBot-MD/issues"
+    "url": "https://github.com/ANGELOFCDEV/ZENTRAXBOT-MD/issues"
   },
   "license": "GPL-3.0-or-later",
   "dependencies": {
